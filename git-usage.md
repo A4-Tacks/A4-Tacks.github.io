@@ -295,3 +295,12 @@ git config set remote.origin.pushurl invalid
 - `git log -L1,8:foo.md`: 显示出涉及指定文件某些行的 commit
 - `git log -L:check_path:src/util.c`: 显示指定文件中涉及该函数的 commit 及函数内容,
   (通常适用于 c 语言, 似乎需要匹配无缩进)
+
+
+一些我基本没用过, 但很有用的
+-------------------------------------------------------------------------------
+- `git bundle` : 似乎备份、传输仓库可用
+- `git filter-repo` : 更加精确的高性能大面积历史重写, 相比 `rebase -m`
+- `git fast-export` : 可以用来迁移 sha1 仓库, 见其手册
+- `git rerere` : 再遇到当前合并冲突将自动解决, 可以用配置自动开启
+- `git maintenance` : 后台服务持续维护仓库状态, 加速 git 操作减少占用等
